@@ -1,0 +1,5 @@
+data/
+*.csv
+.env
+Thumbs.db
+desktop.ini
